@@ -23,20 +23,28 @@ Passionate about transforming complex datasets into actionable insights and buil
 
 ## Featured Projects
 
-### 1. Credit Card Spending Analysis | SQL
-- Analyzed credit card transaction data to identify spending patterns.
-- Explored customer spending across card types, expense categories, cities, and time periods.
-- Applied SQL queries to uncover business insights and transaction trends.
+### 1. [Credit Card Spending Analysis | SQL](https://github.com/Vipul9807/Credit_card_transactions)
 
-### 2. Customer Purchase Behavior & Sales Insights Dashboard
-- Analyzed customer purchase behavior and sales performance.
-- Explored revenue trends, customer segmentation, and key business metrics.
-- Developed an interactive dashboard to support data-driven decisions.
+- Analyzed credit card transaction data to identify customer spending patterns and trends.
+- Explored transactions across card types, expense categories, cities, and time periods.
+- Used SQL queries, aggregations, joins, and analytical techniques to uncover business insights.
+- Derived insights to understand customer spending behavior and transaction distribution.
 
-### 3. Healthcare Readmission Risk Analytics Pipeline
-- Explored healthcare data to understand patient readmission patterns.
-- Applied data analytics and machine learning techniques.
-- Identified potential risk factors through exploratory analysis.
+### 2. [Healthcare Readmission Risk Analytics Pipeline | Python, SQL & Power BI](https://github.com/Vipul9807/Healthcare-Readmission-Risk-Analytics-Pipeline)
+
+- Analyzed hospital readmission data to identify key factors influencing 30-day patient readmission rates.
+- Performed data cleaning, feature engineering, and Exploratory Data Analysis (EDA) using Python (Pandas, NumPy, Matplotlib).
+- Used MySQL queries, including CTEs, Joins, CASE statements, and Window Functions, to analyze patient risk patterns and clinical complexity.
+- Developed an interactive Power BI dashboard with DAX, KPIs, and data visualizations to highlight high-risk patient segments.
+- Generated actionable recommendations around chronic disease management, post-discharge follow-ups, and hospital resource optimization.
+
+### 3. [Employee Absenteeism Prediction System | Python, Machine Learning, MySQL & Tableau](https://github.com/Vipul9807/End_to_End_Absenteeism_Analytics_Project)
+
+- Developed an end-to-end Machine Learning solution to predict excessive employee absenteeism using historical HR data.
+- Performed data preprocessing, feature engineering, feature scaling, and exploratory analysis using Python (Pandas).
+- Implemented a Logistic Regression classification model, achieving **77% training accuracy and 75% testing accuracy**.
+- Integrated the prediction pipeline with MySQL using Python and Object-Oriented Programming (OOP) for structured data storage.
+- Created interactive Tableau dashboards to visualize absenteeism patterns, identify key risk factors, and support proactive workforce planning.
 
 ## Certifications
 
@@ -54,9 +62,13 @@ Passionate about transforming complex datasets into actionable insights and buil
 
 ## Connect With Me
 
-- **LinkedIn:** [Vipul Pandey](https://www.linkedin.com/in/vipulpandey0274/)
-- **GitHub:** [Vipul9807](https://github.com/Vipul9807)
+<a href="https://www.linkedin.com/in/vipulpandey0274/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" height="22"/>
+</a>
+&nbsp;
+<a href="https://github.com/Vipul9807">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22"/>
+</a>
 
----
 
 ⭐ *Always curious, continuously learning, and passionate about turning data into meaningful business insights.*

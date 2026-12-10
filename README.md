@@ -1,4 +1,6 @@
-# Hi, I'm Vipul Pandey! 👋
+# Hi, I'm Vipul Pandey! 
+
+*Always curious, continuously learning, and passionate about turning data into meaningful business insights.*
 
 ### Data Analytics | Data Science | SQL | Python | Power BI
 
@@ -36,7 +38,6 @@ Passionate about transforming complex datasets into actionable insights and buil
 - Performed data cleaning, feature engineering, and Exploratory Data Analysis (EDA) using Python (Pandas, NumPy, Matplotlib).
 - Used MySQL queries, including CTEs, Joins, CASE statements, and Window Functions, to analyze patient risk patterns and clinical complexity.
 - Developed an interactive Power BI dashboard with DAX, KPIs, and data visualizations to highlight high-risk patient segments.
-- Generated actionable recommendations around chronic disease management, post-discharge follow-ups, and hospital resource optimization.
 
 ### 3. [Employee Absenteeism Prediction System | Python, Machine Learning, MySQL & Tableau](https://github.com/Vipul9807/End_to_End_Absenteeism_Analytics_Project)
 
@@ -44,7 +45,6 @@ Passionate about transforming complex datasets into actionable insights and buil
 - Performed data preprocessing, feature engineering, feature scaling, and exploratory analysis using Python (Pandas).
 - Implemented a Logistic Regression classification model, achieving **77% training accuracy and 75% testing accuracy**.
 - Integrated the prediction pipeline with MySQL using Python and Object-Oriented Programming (OOP) for structured data storage.
-- Created interactive Tableau dashboards to visualize absenteeism patterns, identify key risk factors, and support proactive workforce planning.
 
 ## Certifications
 
@@ -70,5 +70,3 @@ Passionate about transforming complex datasets into actionable insights and buil
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22"/>
 </a>
 
-
-⭐ *Always curious, continuously learning, and passionate about turning data into meaningful business insights.*

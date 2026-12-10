@@ -64,8 +64,8 @@ Passionate about transforming complex datasets into actionable insights and buil
 
 #### 📬 Find me at
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vipulpandey0274/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Vipul9807)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vipulpandey0274/)
+[![Github](https://img.shields.io/badge/Github-black?style=flat-square&logo=github&logoColor=white)](https://github.com/Vipul9807)
 
 #### 🛠️ Technologies & Tools
 

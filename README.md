@@ -14,14 +14,15 @@ Currently strengthening my expertise in Python, SQL, Power BI, Excel, and Machin
 
 Passionate about transforming complex datasets into actionable insights and building data-driven solutions for real-world business problems, particularly in healthcare and insurance.
 
-## Technical Skills
+#### 🛠️ Technologies & Tools
 
-- **Programming:** Python, SQL
-- **Data Visualization:** Power BI, Excel
-- **Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
-- **Analytics:** Exploratory Data Analysis, Data Cleaning, Statistical Analysis
-- **Machine Learning:** Regression, Classification, Predictive Modeling
-- **Tools:** Git, GitHub, Jupyter Notebook
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 ## Featured Projects
 
@@ -66,13 +67,3 @@ Passionate about transforming complex datasets into actionable insights and buil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vipulpandey0274/)
 [![Github](https://img.shields.io/badge/Github-black?style=flat-square&logo=github&logoColor=white)](https://github.com/Vipul9807)
-
-#### 🛠️ Technologies & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)

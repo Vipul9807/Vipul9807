@@ -6,7 +6,7 @@
 
 ## About Me
 
-Data Analytics & Data Science Enthusiast with 3.5+ years of experience in UK private healthcare insurance operations at AXA.
+Data Analytics & Data Science Enthusiast with 4+ years of experience in UK private healthcare insurance operations at AXA.
 
 Experienced in claims adjudication, benefits validation, process analysis, SLA/TAT management, and operational reporting.
 
